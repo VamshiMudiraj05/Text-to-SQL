@@ -89,3 +89,8 @@ Conduct final acceptance audit against all requirements, tag v1.0.0 release, and
 
 - **Commit:** `52339cfa`
 - **Summary:** Benchmark dialect execution latency, evaluate memory footprint, and publish Phase 6 architecture performance report.
+
+### Day 46 — Role-Based Access Control (RBAC) and Table Permissions (2026-12-07)
+
+- **Commit:** `782a3fea`
+- **Summary:** Implement fine-grained RBAC restricting which tables and views each user role (admin, analyst, viewer) can query.
