@@ -94,3 +94,8 @@ Conduct final acceptance audit against all requirements, tag v1.0.0 release, and
 
 - **Commit:** `782a3fea`
 - **Summary:** Implement fine-grained RBAC restricting which tables and views each user role (admin, analyst, viewer) can query.
+
+### Day 47 — Dynamic Column-Level Data Masking for Sensitive PII (2026-12-08)
+
+- **Commit:** `a4dbad01`
+- **Summary:** Enforce runtime data masking on sensitive columns (emails, phone numbers, credit cards) based on user role and permissions.
