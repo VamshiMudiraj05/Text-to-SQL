@@ -2,7 +2,7 @@
 
 > **Project Objective:** A production-minded, portfolio-quality application that converts natural-language questions into accurate SQL queries, detects ambiguity, asks users targeted clarification questions, validates generated SQL, executes safe read-only queries, and presents results in an interactive interface.
 > **Start Date:** 2026-10-24 | **Schedule:** Daily at 06:17 (Asia/Kolkata)
-> **Overall Progress:** 46/90 Days Completed (51.1%)
+> **Overall Progress:** 47/90 Days Completed (52.2%)
 
 ## 📊 Progress Overview
 
@@ -542,7 +542,7 @@
 
 ### Phase 7: Enterprise Governance & Security
 
-#### Day 46: Role-Based Access Control (RBAC) and Table Permissions — ✅ Completed
+#### Day 46: Role-Based Access Control (RBAC) and Table Permissions — ✅ Completed (`2f9f0cd`)
 - **Description:** Implement fine-grained RBAC restricting which tables and views each user role (admin, analyst, viewer) can query.
 - **Complexity:** `Medium` | **Dependencies:** `task-day-45`
 - **Acceptance Criteria:**
@@ -553,13 +553,13 @@
   - `src/security/rbac.py`
   - `tests/test_rbac.py`
 
-#### Day 47: Dynamic Column-Level Data Masking for Sensitive PII — ⚪ Planned
+#### Day 47: Dynamic Column-Level Data Masking for Sensitive PII — ✅ Completed
 - **Description:** Enforce runtime data masking on sensitive columns (emails, phone numbers, credit cards) based on user role and permissions.
 - **Complexity:** `Medium` | **Dependencies:** `task-day-46`
 - **Acceptance Criteria:**
-  - [ ] Data masking policy engine supporting full redaction, email masking, and partial digits (***-**-1234)
-  - [ ] Result transformer applying masks to query result rows dynamically
-  - [ ] Tests asserting unprivileged users receive masked PII values
+  - [x] Data masking policy engine supporting full redaction, email masking, and partial digits (***-**-1234)
+  - [x] Result transformer applying masks to query result rows dynamically
+  - [x] Tests asserting unprivileged users receive masked PII values
 - **Key Deliverables:**
   - `src/security/masking.py`
   - `tests/test_masking.py`
