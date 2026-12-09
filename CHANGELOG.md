@@ -99,3 +99,8 @@ Conduct final acceptance audit against all requirements, tag v1.0.0 release, and
 
 - **Commit:** `a4dbad01`
 - **Summary:** Enforce runtime data masking on sensitive columns (emails, phone numbers, credit cards) based on user role and permissions.
+
+### Day 48 — Row-Level Security (RLS) Filter Injection for Multi-Tenancy (2026-12-09)
+
+- **Commit:** `bafc0841`
+- **Summary:** Automatically inject tenant-isolation WHERE clauses (e.g., `tenant_id = ?`) into generated ASTs to prevent multi-tenant data leakage.
