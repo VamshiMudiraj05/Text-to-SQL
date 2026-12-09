@@ -2,7 +2,7 @@
 
 > **Project Objective:** A production-minded, portfolio-quality application that converts natural-language questions into accurate SQL queries, detects ambiguity, asks users targeted clarification questions, validates generated SQL, executes safe read-only queries, and presents results in an interactive interface.
 > **Start Date:** 2026-10-24 | **Schedule:** Daily at 06:17 (Asia/Kolkata)
-> **Overall Progress:** 47/90 Days Completed (52.2%)
+> **Overall Progress:** 48/90 Days Completed (53.3%)
 
 ## 📊 Progress Overview
 
@@ -553,7 +553,7 @@
   - `src/security/rbac.py`
   - `tests/test_rbac.py`
 
-#### Day 47: Dynamic Column-Level Data Masking for Sensitive PII — ✅ Completed
+#### Day 47: Dynamic Column-Level Data Masking for Sensitive PII — ✅ Completed (`a0ef1c0`)
 - **Description:** Enforce runtime data masking on sensitive columns (emails, phone numbers, credit cards) based on user role and permissions.
 - **Complexity:** `Medium` | **Dependencies:** `task-day-46`
 - **Acceptance Criteria:**
@@ -564,13 +564,13 @@
   - `src/security/masking.py`
   - `tests/test_masking.py`
 
-#### Day 48: Row-Level Security (RLS) Filter Injection for Multi-Tenancy — ⚪ Planned
+#### Day 48: Row-Level Security (RLS) Filter Injection for Multi-Tenancy — ✅ Completed
 - **Description:** Automatically inject tenant-isolation WHERE clauses (e.g., `tenant_id = ?`) into generated ASTs to prevent multi-tenant data leakage.
 - **Complexity:** `High` | **Dependencies:** `task-day-47`
 - **Acceptance Criteria:**
-  - [ ] AST rewriter appending mandatory tenant filter conditions to every table in query
-  - [ ] Handles joins, subqueries, and CTEs without bypassing tenant isolation
-  - [ ] Tests verifying tenant filter cannot be bypassed by tricky phrasing
+  - [x] AST rewriter appending mandatory tenant filter conditions to every table in query
+  - [x] Handles joins, subqueries, and CTEs without bypassing tenant isolation
+  - [x] Tests verifying tenant filter cannot be bypassed by tricky phrasing
 - **Key Deliverables:**
   - `src/security/rls_injector.py`
   - `tests/test_rls_injector.py`
