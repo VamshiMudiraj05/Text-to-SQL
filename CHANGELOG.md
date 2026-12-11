@@ -109,3 +109,8 @@ Conduct final acceptance audit against all requirements, tag v1.0.0 release, and
 
 - **Commit:** `19c1f0d8`
 - **Summary:** Implement structured, append-only security audit log recording every user prompt, generated SQL, execution latency, and actor identity.
+
+### Day 50 — Query Anomaly Detection on Latency and Result Volumes (2026-12-11)
+
+- **Commit:** `d6f75b71`
+- **Summary:** Build anomaly detector identifying suspicious spikes in row volume or abnormal query frequencies indicating data scraping.
