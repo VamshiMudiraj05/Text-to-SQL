@@ -2,7 +2,7 @@
 
 > **Project Objective:** A production-minded, portfolio-quality application that converts natural-language questions into accurate SQL queries, detects ambiguity, asks users targeted clarification questions, validates generated SQL, executes safe read-only queries, and presents results in an interactive interface.
 > **Start Date:** 2026-10-24 | **Schedule:** Daily at 06:17 (Asia/Kolkata)
-> **Overall Progress:** 50/90 Days Completed (55.6%)
+> **Overall Progress:** 51/90 Days Completed (56.7%)
 
 ## 📊 Progress Overview
 
@@ -586,7 +586,7 @@
   - `src/security/audit_logger.py`
   - `tests/test_audit_logger.py`
 
-#### Day 50: Query Anomaly Detection on Latency and Result Volumes — ✅ Completed
+#### Day 50: Query Anomaly Detection on Latency and Result Volumes — ✅ Completed (`f49d1f4`)
 - **Description:** Build anomaly detector identifying suspicious spikes in row volume or abnormal query frequencies indicating data scraping.
 - **Complexity:** `Medium` | **Dependencies:** `task-day-49`
 - **Acceptance Criteria:**
@@ -597,13 +597,13 @@
   - `src/security/anomaly_detector.py`
   - `tests/test_anomaly_detector.py`
 
-#### Day 51: API Rate Limiting and Token Bucket Request Throttling — ⚪ Planned
+#### Day 51: API Rate Limiting and Token Bucket Request Throttling — ✅ Completed
 - **Description:** Add token bucket rate limiter to protect API endpoints against denial-of-service and abusive automated traffic.
 - **Complexity:** `Low` | **Dependencies:** `task-day-50`
 - **Acceptance Criteria:**
-  - [ ] Token bucket rate limiter with sliding window tracking per IP and API key
-  - [ ] HTTP 429 response with Retry-After header and descriptive error payload
-  - [ ] Tests asserting rate limit enforcement under simulated burst traffic
+  - [x] Token bucket rate limiter with sliding window tracking per IP and API key
+  - [x] HTTP 429 response with Retry-After header and descriptive error payload
+  - [x] Tests asserting rate limit enforcement under simulated burst traffic
 - **Key Deliverables:**
   - `src/api/rate_limiter.py`
   - `tests/test_rate_limiter.py`
