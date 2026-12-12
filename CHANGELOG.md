@@ -114,3 +114,8 @@ Conduct final acceptance audit against all requirements, tag v1.0.0 release, and
 
 - **Commit:** `d6f75b71`
 - **Summary:** Build anomaly detector identifying suspicious spikes in row volume or abnormal query frequencies indicating data scraping.
+
+### Day 51 — API Rate Limiting and Token Bucket Request Throttling (2026-12-12)
+
+- **Commit:** `07750349`
+- **Summary:** Add token bucket rate limiter to protect API endpoints against denial-of-service and abusive automated traffic.
