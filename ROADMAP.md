@@ -2,7 +2,7 @@
 
 > **Project Objective:** A production-minded, portfolio-quality application that converts natural-language questions into accurate SQL queries, detects ambiguity, asks users targeted clarification questions, validates generated SQL, executes safe read-only queries, and presents results in an interactive interface.
 > **Start Date:** 2026-10-24 | **Schedule:** Daily at 06:17 (Asia/Kolkata)
-> **Overall Progress:** 51/90 Days Completed (56.7%)
+> **Overall Progress:** 52/90 Days Completed (57.8%)
 
 ## 📊 Progress Overview
 
@@ -597,7 +597,7 @@
   - `src/security/anomaly_detector.py`
   - `tests/test_anomaly_detector.py`
 
-#### Day 51: API Rate Limiting and Token Bucket Request Throttling — ✅ Completed
+#### Day 51: API Rate Limiting and Token Bucket Request Throttling — ✅ Completed (`0736d73`)
 - **Description:** Add token bucket rate limiter to protect API endpoints against denial-of-service and abusive automated traffic.
 - **Complexity:** `Low` | **Dependencies:** `task-day-50`
 - **Acceptance Criteria:**
@@ -608,13 +608,13 @@
   - `src/api/rate_limiter.py`
   - `tests/test_rate_limiter.py`
 
-#### Day 52: OAuth2 and JWT Authentication Middleware Integration — ⚪ Planned
+#### Day 52: OAuth2 and JWT Authentication Middleware Integration — ✅ Completed
 - **Description:** Integrate JWT authentication middleware validating bearer tokens, extracting user claims, and establishing request security context.
 - **Complexity:** `Medium` | **Dependencies:** `task-day-51`
 - **Acceptance Criteria:**
-  - [ ] JWT validator checking signature, expiration, and issuer claims
-  - [ ] FastAPI dependency injecting AuthenticatedUser into route handlers
-  - [ ] Tests asserting protected endpoints reject unauthenticated or expired tokens
+  - [x] JWT validator checking signature, expiration, and issuer claims
+  - [x] FastAPI dependency injecting AuthenticatedUser into route handlers
+  - [x] Tests asserting protected endpoints reject unauthenticated or expired tokens
 - **Key Deliverables:**
   - `src/auth/jwt_handler.py`
   - `src/auth/middleware.py`
