@@ -129,3 +129,8 @@ Conduct final acceptance audit against all requirements, tag v1.0.0 release, and
 
 - **Commit:** `0555eef1`
 - **Summary:** Implement round-robin connection load balancer across read-only database replicas with automatic unhealthy replica eviction.
+
+### Day 54 — Query Complexity Scoring and Maximum Join/Subquery Depth Limits (2026-12-15)
+
+- **Commit:** `34d46cb8`
+- **Summary:** Calculate static query complexity score based on join count, subquery nesting depth, and aggregation complexity to prevent heavy queries.
