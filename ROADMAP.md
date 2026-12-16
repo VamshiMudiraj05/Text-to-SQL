@@ -2,7 +2,7 @@
 
 > **Project Objective:** A production-minded, portfolio-quality application that converts natural-language questions into accurate SQL queries, detects ambiguity, asks users targeted clarification questions, validates generated SQL, executes safe read-only queries, and presents results in an interactive interface.
 > **Start Date:** 2026-10-24 | **Schedule:** Daily at 06:17 (Asia/Kolkata)
-> **Overall Progress:** 54/90 Days Completed (60.0%)
+> **Overall Progress:** 55/90 Days Completed (61.1%)
 
 ## 📊 Progress Overview
 
@@ -631,7 +631,7 @@
   - `src/db/replica_pool.py`
   - `tests/test_replica_pool.py`
 
-#### Day 54: Query Complexity Scoring and Maximum Join/Subquery Depth Limits — ✅ Completed
+#### Day 54: Query Complexity Scoring and Maximum Join/Subquery Depth Limits — ✅ Completed (`a46597e`)
 - **Description:** Calculate static query complexity score based on join count, subquery nesting depth, and aggregation complexity to prevent heavy queries.
 - **Complexity:** `Medium` | **Dependencies:** `task-day-53`
 - **Acceptance Criteria:**
@@ -642,13 +642,13 @@
   - `src/security/complexity_scorer.py`
   - `tests/test_complexity_scorer.py`
 
-#### Day 55: Data Lineage Graph: Mapping SQL Columns to Base Schema Tables — ⚪ Planned
+#### Day 55: Data Lineage Graph: Mapping SQL Columns to Base Schema Tables — ✅ Completed
 - **Description:** Analyze SQL queries to build column-level lineage graph mapping output attributes back to physical source tables and expressions.
 - **Complexity:** `High` | **Dependencies:** `task-day-54`
 - **Acceptance Criteria:**
-  - [ ] Lineage extractor tracing alias chains and transformations back to root database columns
-  - [ ] Generates JSON data lineage graph indicating source dependencies
-  - [ ] Tests asserting correct source column attribution on multi-table joined queries
+  - [x] Lineage extractor tracing alias chains and transformations back to root database columns
+  - [x] Generates JSON data lineage graph indicating source dependencies
+  - [x] Tests asserting correct source column attribution on multi-table joined queries
 - **Key Deliverables:**
   - `src/engine/lineage_tracker.py`
   - `tests/test_lineage_tracker.py`
