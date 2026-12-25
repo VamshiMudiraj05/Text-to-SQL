@@ -179,3 +179,8 @@ Conduct final acceptance audit against all requirements, tag v1.0.0 release, and
 
 - **Commit:** `078cc1a9`
 - **Summary:** Implement client-side export allowing users to download generated charts as high-resolution PNG, SVG, or printable PDF reports.
+
+### Day 64 — SQL Query Diff Viewer Highlighting Clarification Impact (2026-12-25)
+
+- **Commit:** `1d8534db`
+- **Summary:** Build visual diff viewer comparing original preliminary SQL against refined SQL following user clarification selection.
